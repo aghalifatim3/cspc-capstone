@@ -7,6 +7,7 @@ rule all:
     input:
         "results/tables/stead_metrics.csv",
         "results/tables/stead_ci.csv",
+        "results/tables/stead_snr_test.csv",
         "results/tables/ims_metrics.csv",
         "results/tables/ims_sensitivity.csv",
         "results/figures/stead_accuracy.png",
@@ -89,3 +90,12 @@ rule stead_sample_from_raw:
         hdf5="data/raw/stead_sample_rebuilt/stead_sample.hdf5",
     shell:
         "python -m cspc.make_stead_sample {input.csv} {input.hdf5} data/raw/stead_sample_rebuilt"
+
+
+rule stead_snr_test:
+    input:
+        "results/tables/stead_errors.csv",
+    output:
+        "results/tables/stead_snr_test.csv",
+    shell:
+        "python -m cspc.run_stead_test {input} {output}"

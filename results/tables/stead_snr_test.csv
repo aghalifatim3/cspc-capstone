@@ -1,0 +1,2 @@
+chi2,dof,p_chi2,odds_ratio_high_vs_low,p_fisher_low_vs_high,hits_low,misses_low,hits_mid,misses_mid,hits_high,misses_high
+31.2843817268596,2,1.609469767068655e-07,49.0,1.841712660311277e-08,25,25,39,11,49,1
