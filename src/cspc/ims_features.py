@@ -30,3 +30,9 @@ def extract_features(raw_dir):
     feat = pd.DataFrame(rows)
     feat["time"] = pd.to_datetime(feat["timestamp"], format="%Y.%m.%d.%H.%M.%S")
     return feat
+
+
+if __name__ == "__main__":
+    import sys
+
+    extract_features(sys.argv[1]).to_csv(sys.argv[2], index=False)

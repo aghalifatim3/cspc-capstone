@@ -26,10 +26,10 @@ def plot_stead(metrics_csv, errors_csv, out_png):
     ax[0].set_xticks(x)
     ax[0].set_xticklabels([f"{g[4:]}\n{lo:.0f}-{hi:.0f} dB" for g, lo, hi in
                            zip(m["group"], m["snr_min_db"], m["snr_max_db"])])
-    ax[0].set_ylim(0, 1.05)
+    ax[0].set_ylim(0, 1.3)
     ax[0].set_ylabel("fraction of earthquake traces")
     ax[0].set_xlabel("SNR tercile")
-    ax[0].legend(loc="lower right")
+    ax[0].legend(loc="upper left")
 
     ax[1].hist(np.clip(e, -5, 5), bins=40, color="tab:gray")
     ax[1].axvline(0, color="k", lw=0.8)
