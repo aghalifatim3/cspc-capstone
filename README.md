@@ -78,6 +78,15 @@ Download the `1st_test` folder of the IMS dataset from Kaggle into `data/raw/ims
 ```bash
 snakemake --cores 1 results/tables/ims_features_from_raw.csv
 ```
+### Optional: redraw the STEAD sample from the full files
+
+Download `merge.csv` and `merge.hdf5` from the STEAD page on Kaggle into `data/raw/stead/`, then run:
+
+```bash
+snakemake --cores 1 data/raw/stead_sample_rebuilt/stead_sample.csv
+```
+
+The sample is written to `data/raw/stead_sample_rebuilt/` so that it never overwrites the committed one.
 
 ## Repository layout
 
@@ -86,7 +95,8 @@ Snakefile            pipeline: samples -> tables -> figures
 config.yaml          input paths
 environment.yml      pinned conda environment
 src/cspc/            stalta, io, metrics, reference, run_stead, run_stead_ci,
-                     ims_features, run_ims, run_ims_sensitivity, plots
+                     ims_features, run_ims,
+                     make_stead_sample, run_ims_sensitivity,plots
 tests/               pytest tests
 data/sample/         small samples of STEAD and IMS (committed)
 results/             generated tables and figures

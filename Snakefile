@@ -76,3 +76,16 @@ rule ims_features_from_raw:
         "results/tables/ims_features_from_raw.csv",
     shell:
         "python -m cspc.ims_features {input} {output}"
+
+
+# Optional, not part of `all`: redraw the STEAD sample from the full files
+# (download merge.csv and merge.hdf5 from Kaggle into data/raw/stead/ first).
+rule stead_sample_from_raw:
+    input:
+        csv="data/raw/stead/merge.csv",
+        hdf5="data/raw/stead/merge.hdf5",
+    output:
+        csv="data/raw/stead_sample_rebuilt/stead_sample.csv",
+        hdf5="data/raw/stead_sample_rebuilt/stead_sample.hdf5",
+    shell:
+        "python -m cspc.make_stead_sample {input.csv} {input.hdf5} data/raw/stead_sample_rebuilt"
