@@ -39,7 +39,7 @@ STEAD, test half (150 earthquake and 50 noise traces), STA = 25, LTA = 400 sampl
 | Metric | Estimate | 95 % CI |
 |---|---|---|
 | Detection rate | 0.847 | 0.787 to 0.900 |
-| Hit rate (within 1 s of the true P) | 0.753 | 0.687 to 0.820 |
+| Hit rate (within 1 s of the true P, over all earthquake traces) | 0.753 | 0.687 to 0.820 |
 | False-alarm rate on noise | 0.120 | 0.040 to 0.220 |
 
 The hit rate grows with the signal-to-noise ratio: 0.50 (lowest SNR tercile), 0.78 (middle), 0.98 (highest). A chi-square test rejects independence of hit rate and SNR tercile (chi2 = 31.3, 2 d.f., p = 1.6e-7), and a Fisher exact test between the lowest and highest tercile gives p = 1.8e-8.
