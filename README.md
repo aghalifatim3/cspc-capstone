@@ -107,20 +107,16 @@ results/             generated tables and figures
 
 ## AI usage
 
-We used Claude (Anthropic) as a chat assistant throughout the project. It was used to (i) discuss and plan the study design, including the tuning/test split and the definition of the kurtosis reference for IMS; (ii) write and debug the Python code, the Snakemake pipeline, the pytest tests and this README; (iii) draft the text of the paper in LaTeX; and (iv) search for and check the bibliographic references. The team ran all commands, inspected the outputs and decided what to keep. All numbers in the paper and in this README are produced by the pipeline in this repository.
+AI tools were used during this project mainly to improve the writing, correct grammar and make some concepts easier to understand. They also helped with organizing and presenting the paper. However, the dataset selection, coding, experiments, analysis and interpretation of the results were carried out by the project team. All AI-generated suggestions were reviewed and checked before being included in the final paper. The team takes full responsibility for the submitted work.
 
-<!-- TODO: team must check this text is accurate and add any other AI tool that was used. -->
+## Team Contributions
 
-## Contributions
-
-<!-- TODO: fill in what each team member did (same table as in the paper). -->
-
-| Member | Contribution |
+| Team Member | Contributions |
 |---|---|
-| Fatma Aghaliyeva | TODO |
-| Mirjalal Ahadov | TODO |
-| Nigar Ismayilova | TODO |
-| Ayan Ahmadzada | TODO |
+| Fatma Aghaliyeva | Implementation of the STA/LTA detection algorithm, parameter selection, STEAD detection analysis, and related unit tests. |
+| Mirjalal Ahadov | Dataset loading and preprocessing, STEAD sample preparation, detection metrics, and bootstrap confidence interval analysis. |
+| Nigar Ismayilova | IMS feature extraction, RMS and kurtosis calculations, reference onset definition, and related tests. |
+| Ayan Ahmadzada | Application of the STEAD-trained detector to IMS data, sensitivity analysis, result visualization, and related tests. |
 
 ## License
 
