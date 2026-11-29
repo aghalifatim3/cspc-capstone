@@ -22,7 +22,7 @@ We measure the accuracy on earthquake recordings, where the true P-wave arrival 
 The full datasets are too big for a repository (STEAD alone is about 98 GB), so the repository ships two small samples in `data/sample/`:
 
 - `data/sample/stead/`: 300 earthquake traces (manual P picks only) and 100 noise traces, drawn at random (seed 42) from the full STEAD files.
-- `data/sample/ims/ims_features.csv`: RMS and kurtosis of every channel for each of the 2156 snapshots (the raw files are about 6 GB).
+- `data/sample/ims/ims_features.csv`: RMS and kurtosis of every channel for each of the 2156 snapshots (the full dataset, all three tests, is about 6.5 GB).
 
 ## Method in brief
 
